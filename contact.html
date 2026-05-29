@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Contact Us | Riskon Architecture & Interior Designer Pvt Ltd</title>
+  <meta name="description" content="Get in touch with Riskon Architecture & Interior Designer Pvt Ltd in Uttar Pradesh. Call +91 9128129945 or submit an online quote request.">
+  
+  <!-- Fonts & Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Leaflet Map CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    /* Custom map sizing and styling overrides */
+    #map {
+      width: 100%;
+      height: 450px;
+      border: 1px solid var(--border-color);
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- --- HEADER / NAVIGATION --- -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        <div>
+          <span class="text-gold-gradient">RISKON</span>
+          <span class="logo-sub">Architecture & Interior</span>
+        </div>
+      </a>
+      
+      <nav class="nav-menu-wrapper">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About Company</a></li>
+          <li><a href="services.html" class="nav-link">Our Services</a></li>
+          <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <i class="fas fa-sun"></i>
+        </button>
+        <button class="menu-toggle" aria-label="Toggle mobile menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- PAGE BANNER --- -->
+  <section class="page-banner">
+    <img src="assets/hero.png" alt="Contact banner background" class="banner-bg">
+    <div class="container">
+      <div class="banner-content">
+        <h1 class="banner-title text-gold-gradient">Contact Us</h1>
+        <ul class="breadcrumbs">
+          <li><a href="index.html">Home</a></li>
+          <li class="breadcrumb-separator">/</li>
+          <li>Contact Us</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- CONTACT FORM & DETAILS --- -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-layout">
+        
+        <!-- Contact Information Details -->
+        <div class="contact-info reveal-left">
+          <div class="section-header" style="margin-bottom: 2rem;">
+            <span class="section-subtitle">Reach Us Directly</span>
+            <h2 class="section-title">Let's Discuss Your Dream Project</h2>
+            <p class="section-desc">Have questions about land size compatibility, construction costs, or interior layout estimations? Contact our team.</p>
+          </div>
+          
+          <div class="contact-details-list">
+            <!-- Office Address -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <h4 class="contact-detail-label">Corporate Office</h4>
+                <p class="contact-detail-value">Riskon Corporate Office, Sector 4, Hazratganj, Lucknow, Uttar Pradesh, India</p>
+              </div>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <h4 class="contact-detail-label">Call / WhatsApp</h4>
+                <p class="contact-detail-value"><a href="tel:+919128129945" style="color: inherit; text-decoration: none;">+91 9128129945</a></p>
+              </div>
+            </div>
+
+            <!-- Email Address -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4 class="contact-detail-label">Email Support</h4>
+                <p class="contact-detail-value"><a href="mailto:info@riskon.in" style="color: inherit; text-decoration: none;">info@riskon.in</a></p>
+              </div>
+            </div>
+
+            <!-- Working Hours -->
+            <div class="contact-detail-item">
+              <div class="contact-detail-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4 class="contact-detail-label">Office Hours</h4>
+                <p class="contact-detail-value">Monday – Saturday: 10:00 AM – 7:00 PM</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 1rem;">
+            <h4 class="contact-detail-label" style="margin-bottom: 1rem;">Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="#" class="social-icon" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Inquire Lead Form -->
+        <div class="reveal">
+          <form id="riskon-contact-form" class="contact-form">
+            <h3 class="section-title text-gold-gradient" style="font-size: 1.8rem; margin-bottom: 2rem; border-bottom: none;">Send a Message</h3>
+            
+            <div id="form-success-msg" class="form-message">
+              Thank you! Your inquiry was successfully sent. A Riskon project representative will contact you within 24 hours.
+            </div>
+
+            <div class="form-group">
+              <label for="form-name" class="form-label">Full Name *</label>
+              <input type="text" id="form-name" class="form-control" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="form-email" class="form-label">Email Address *</label>
+                <input type="email" id="form-email" class="form-control" placeholder="Enter email address" required>
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="form-phone" class="form-label">Phone Number *</label>
+                <input type="tel" id="form-phone" class="form-control" placeholder="Enter mobile number" required>
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="form-project-type" class="form-label">Project Type</label>
+                <select id="form-project-type" class="form-control" style="background-color: var(--bg-primary);">
+                  <option value="Residential Architecture">Residential Architecture</option>
+                  <option value="Residential Interior">Residential Interior</option>
+                  <option value="Commercial Interior">Commercial Interior</option>
+                  <option value="Landscape Design">Landscape Design</option>
+                  <option value="Turnkey Construction">Turnkey Construction</option>
+                  <option value="Consultation Only">Consultation Only</option>
+                </select>
+              </div>
+              <div class="form-group" style="margin-bottom: 0;">
+                <label for="form-budget" class="form-label">Estimated Budget</label>
+                <select id="form-budget" class="form-control" style="background-color: var(--bg-primary);">
+                  <option value="Under 5 Lakhs">Under 5 Lakhs</option>
+                  <option value="5 - 15 Lakhs">5 - 15 Lakhs</option>
+                  <option value="15 - 35 Lakhs">15 - 35 Lakhs</option>
+                  <option value="35 Lakhs+">35 Lakhs+</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="form-message" class="form-label">Describe Your Project *</label>
+              <textarea id="form-message" class="form-control" placeholder="Tell us about your space size, locations, requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Request</button>
+          </form>
+        </div>
+
+      </div>
+
+      <!-- Leaflet Interactive Map Container -->
+      <div class="reveal" style="margin-top: 6rem;">
+        <span class="section-subtitle" style="text-align: center;">Our Location Map</span>
+        <h2 class="section-title" style="text-align: center; margin-bottom: 3rem;">Find Us in Uttar Pradesh</h2>
+        <div id="map"></div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- --- FOOTER --- -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div>
+              <span class="text-gold-gradient">RISKON</span>
+              <span class="logo-sub">Architecture & Interior</span>
+            </div>
+          </a>
+          <p class="footer-desc">Riskon Architecture & Interior Designer Pvt Ltd is a dynamic, full-service design firm delivering elegant spatial planning and turnkey construction.</p>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Company</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="portfolio.html">Portfolio Showcase</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Our Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Architectural Layouts</a></li>
+            <li><a href="services.html">Interior Architecture</a></li>
+            <li><a href="services.html">3D Spatial Renders</a></li>
+            <li><a href="services.html">Turnkey Execution</a></li>
+            <li><a href="services.html">Landscape Planning</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Contact Information</h3>
+          <ul class="footer-contact-list">
+            <li class="footer-contact-item">
+              <i class="fas fa-location-dot"></i>
+              <span>Uttar Pradesh, India</span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="fas fa-phone"></i>
+              <span><a href="tel:+919128129945" style="color: inherit;">+91 9128129945</a></span>
+            </li>
+            <li class="footer-contact-item">
+              <i class="fas fa-envelope"></i>
+              <span><a href="mailto:info@riskon.in" style="color: inherit;">info@riskon.in</a></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Riskon Architecture & Interior Designer Pvt Ltd. All rights reserved.</p>
+        <p class="footer-credit">Designed by <a href="#" target="_blank" rel="noopener">Antigravity</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Leaflet Map JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+  <script>
+    // Initialize Leaflet Map
+    document.addEventListener('DOMContentLoaded', () => {
+      const mapElement = document.getElementById('map');
+      if (mapElement) {
+        // Lucknow, Uttar Pradesh coordinates
+        const latitude = 26.8467;
+        const longitude = 80.9462;
+        
+        const map = L.map('map', {
+          scrollWheelZoom: false // Prevent accidental scrolling zoom
+        }).setView([latitude, longitude], 13);
+
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+        }).addTo(map);
+
+        // Custom Gold/Red Marker style representation (Using standard Leaflet marker with custom popup)
+        const marker = L.marker([latitude, longitude]).addTo(map);
+        marker.bindPopup(`
+          <div style="font-family: 'Outfit', sans-serif; color: #111; padding: 0.25rem;">
+            <h4 style="font-family: 'Playfair Display', serif; margin: 0 0 0.25rem 0; font-size: 1rem; color: #D4AF37;">Riskon Architecture</h4>
+            <p style="margin: 0; font-size: 0.8rem; color: #555;">Sector 4, Hazratganj, Lucknow,<br>Uttar Pradesh, India</p>
+            <p style="margin: 0.25rem 0 0 0; font-size: 0.8rem; font-weight: 600;"><i class="fas fa-phone" style="color:#D4AF37;"></i> +91 9128129945</p>
+          </div>
+        `).openPopup();
+      }
+    });
+  </script>
+</body>
+</html>

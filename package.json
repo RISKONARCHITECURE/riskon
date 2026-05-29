@@ -1,0 +1,21 @@
+{
+  "name": "riskon-architecture-website",
+  "version": "1.0.0",
+  "description": "Corporate website for Riskon Architecture & Interior Designer Pvt Ltd",
+  "main": "index.html",
+  "scripts": {
+    "start": "browser-sync start --server --files \"*.html, css/*.css, js/*.js\""
+  },
+  "keywords": [
+    "riskon",
+    "architecture",
+    "interior",
+    "design",
+    "website"
+  ],
+  "author": "Antigravity",
+  "license": "ISC",
+  "devDependencies": {
+    "browser-sync": "^3.0.2"
+  }
+}
